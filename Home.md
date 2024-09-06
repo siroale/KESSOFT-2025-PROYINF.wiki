@@ -1,7 +1,7 @@
 # Wiki Grupo 1
 
-* [Objetivos y criterios de éxito](objetivos-y-criterios-de-éxito)
+* [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 
-* [Actores relevantes y diagrama de contexto](actores-relevantes) 
+* [Actores relevantes y diagrama de contexto](Actores-relevantes) 
 
-* [Modelo de dominio](modelo-de-dominio)
+* [Modelo de dominio](Modelo-de-dominio)
