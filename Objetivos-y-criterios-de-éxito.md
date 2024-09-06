@@ -1,5 +1,3 @@
-# Objetivos y Criterios de Éxito
-
 ## Problema a solventar
 
 El problema que se nos presenta es la poca automatización de una tarea repetitiva a la hora de crear folletos, esto lleva a largos tiempos de creación con un promedio 3 meses de duración.
