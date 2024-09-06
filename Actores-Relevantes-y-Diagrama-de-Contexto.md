@@ -1,4 +1,4 @@
-# Actores Relevantes
+## Actores Relevantes
 
 **Internos:**
 
