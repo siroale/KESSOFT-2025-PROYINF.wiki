@@ -4,7 +4,7 @@ El problema que se nos presenta es la poca automatización de una tarea repetiti
 
 ## Objetivos
 
-El objetivo principal es la automatización de la generación de folletos, a partir de un cierto contexto, acotado mediante el uso de inteligencia artificial, para que estos folletos sean después súbidos a acceso público en un portal web.
+El objetivo principal del proyecto es la reducción del tiempo de creación de folletos mediante automatización, para que después de ser chequeados puedan ser accedidos de forma pública.
 
 ## Criterios de Éxito
 
