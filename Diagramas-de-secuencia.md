@@ -2,16 +2,16 @@
 
 El escenario representado en este diagrama es el de cuando un administrador hace la petición de un nuevo boletín, donde puede ver el estado en que se encuentra el proceso de creación de este.
 
-![peticion boletin](https://github.com/user-attachments/assets/eb9307b3-ff13-4d07-94e6-80639dba994e)
+![Petición de Boletín](https://github.com/user-attachments/assets/a24e672e-aedf-4779-93e2-53b8ec3c77c9)
 
 ## HU2: [Visualización del boletín](https://github.com/siroale/GRUPO1-2024-PROYINF/issues/2#issue-2544105758)
 
 El escenario representado en este diagrama es el de un usuario cuando accede al portal público donde puede buscar y descargar boletines.
 
-![Visualización de Boletín](https://github.com/user-attachments/assets/ff379dfb-eb87-491c-958e-0339ed235473)
+![Visualización de Boletín](https://github.com/user-attachments/assets/d9a90fe9-0335-4aba-b7f5-5a9401bfe101)
 
 ## HU3: [Revisión del boletín](https://github.com/siroale/GRUPO1-2024-PROYINF/issues/4#issue-2546412381)
 
 El escenario representado en este diagrama es cuando un boletín nuevo fue creado y las bibliotecologas pueden acceder a el para revisarlo, editarlo y aceptarlo.
 
-![Revisión de Boletines](https://github.com/user-attachments/assets/3318b7ef-14a7-4813-b9ea-4f6248fa1f54)
+![Revisión de Boletines](https://github.com/user-attachments/assets/f4caf0f8-56df-4018-942f-ab1cb1210fd0)
