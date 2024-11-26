@@ -25,7 +25,9 @@
 ## Exito del Proyecto
 
 Como grupo creemos que el proyecto fue un exito parcial, esto debido a que se pudieron implementar la gran mayoría de las HUs que se propusieron en torno a los requerimientos del cliente, el sitio web público se encuentra totalmente hecho y la parte de administración de boletines se encuentra funcional. 
+
 Sin embargo, una de las partes más importantes del proyecto, que era la generación de boletines mediante una IA, no se logró implementar, esto debido a que no poseiamos los recursos para ocupar una IA ya hecha como ChatGPT, ni para entrenar una IA nosotros mismos, además el acceso a las fuentes de los boletines se nos hizo más complicado de lo que pensabamos, ya que tendriamos que crear un Web Scrapper para cada fuente, que se vería obsoleto cuando la fuente decida cambiar el formato de su página.
+
 Como parche simulamos la interacción con la IA con un Virtual Device que simula la transferencia de datos entre la aplicación y lo que sería la IA, tecnicamente si se tuviera una IA se podría conectar facilmete con la aplicación.
 
 ### Puntos principales de influencia
