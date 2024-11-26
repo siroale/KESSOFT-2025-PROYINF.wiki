@@ -1,5 +1,4 @@
 ## Aspectos Trabajados
-A continuación, se detallan los aspectos del sistema que lograron ser completados y que están alineados con las Historias de Usuario (HUs) documentadas:
 
 1. **Feedback de los usuarios**: Implementación de la funcionalidad para recopilar y mostrar datos estadísticos sobre los boletines más visitados por los usuarios.
 2. **Control de acciones**: Desarrollo del sistema para registrar y mostrar información sobre quién subió o generó los boletines.
