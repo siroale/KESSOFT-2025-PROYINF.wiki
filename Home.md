@@ -11,5 +11,3 @@
 * [Servicios](Servicios)
 
 * [Resultados Finales](Resultados-Finales)
-
-* [Hito 1 ISW‐2025.1](Hito 1 ISW‐2025.1)
