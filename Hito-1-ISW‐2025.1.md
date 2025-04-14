@@ -63,9 +63,3 @@ El equipo sigue buenas prácticas, herramientas adecuadas y adaptadas a sus nece
 | 5 | **Cliente cancela el proyecto** | El cliente podría decidir cancelar el proyecto. | Todo el proyecto | Alto | Baja | Media | Cumplir expectativas del cliente | No Activo |
 
 ---
-
-## Secciones principales
-
-- [x] Hito 1  
-- [x] Evaluación SEMAT  
-- [x] Análisis de Riesgos
