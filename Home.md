@@ -13,3 +13,4 @@
 - [Objetivos y criterios de éxito 2025-1](Objetivos-y-criterios-de-éxito-2025-1)
 - [Actores relevantes y diagrama de contexto 2025-1](Actores-Relevantes-y-Diagrama-de-Contexto-2025-1) 
 - [Modelo de dominio 2025-1](Modelo-de-dominio-2025-1)
+- [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
