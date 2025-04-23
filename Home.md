@@ -14,3 +14,5 @@
 - [Actores relevantes y diagrama de contexto 2025](Actores-Relevantes-y-Diagrama-de-Contexto-2025) 
 - [Modelo de dominio 2025](Modelo-de-dominio-2025)
 - [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
+
+El Planning Poker se hizo con una escala del 1 al 89, ocupando la siguiente página [Planning Poker Online](https://planningpokeronline.com/).
