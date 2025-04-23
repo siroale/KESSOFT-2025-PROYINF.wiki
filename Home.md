@@ -15,4 +15,4 @@
 - [Modelo de dominio 2025](Modelo-de-dominio-2025)
 - [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 
-El Planning Poker se hizo con una escala del 1 al 89, ocupando la siguiente página [Planning Poker Online](https://planningpokeronline.com/).
+El Planning Poker se hizo con la escala de Fibonacci (0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89), ocupando la siguiente página [Planning Poker Online](https://planningpokeronline.com/).
