@@ -16,6 +16,6 @@
 - [Proceso descrito por el cliente](Proceso-descrito-por-el-cliente)
 - [Testing](Testing)
 - [Concerns](concerns)
-- [Pruebas de Performance] (Pruebas-de-Performance)
+- [Pruebas de Performance](Pruebas-de-Performance)
 
 El Planning Poker se hizo con la escala de Fibonacci (0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89), ocupando la siguiente página [Planning Poker Online](https://planningpokeronline.com/).
