@@ -29,6 +29,6 @@ La recomendación de Sonarqube es asociar los <label> tags con su respectivo con
 
 ### Solución
 
-![quality issue reliability major level](https://github.com/user-attachments/assets/88585515-0935-451a-b4c0-3eb21e60cf89)
+![fix quality issue reliability major level](https://github.com/user-attachments/assets/4d7a7428-982f-4f5d-97e8-e85346e428b4)
 
 La imagen muestra un ejemplo de como se arreglo este problema de accesibilidad, teníamos varios de estos issues en varias partes del código y todos fueron solucionados.
