@@ -17,4 +17,5 @@
 - [Planning Poker y Estimación de HUs](Planning-Poker-y-Estimación-de-HUs)
 - [Testing](Testing)
 - [Concerns](concerns)
+- [Inspección Sonarqube](Inspección-Sonarqube)
 - [Pruebas de Performance](Pruebas-de-Performance)
